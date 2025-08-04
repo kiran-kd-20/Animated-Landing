@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseTrack - AI Fitness Coach</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-900 text-white font-sans">
+  <!-- Navbar -->
+  <header class="sticky top-0 bg-gray-900 bg-opacity-90 z-50 shadow">
+    <nav class="container mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-2xl font-bold text-green-400">PulseTrack</h1>
+      
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#features" class="hover:text-green-400 transition">Features</a></li>
+        <li><a href="#pricing" class="hover:text-green-400 transition">Pricing</a></li>
+        <li><a href="#contact" class="hover:text-green-400 transition">Contact</a></li>
+      </ul>
+      
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-900 bg-opacity-95 absolute top-full left-0 w-full shadow-lg">
+      <ul class="flex flex-col space-y-4 px-6 py-4">
+        <li><a href="#features" class="block py-2 hover:text-green-400 transition mobile-link">Features</a></li>
+        <li><a href="#pricing" class="block py-2 hover:text-green-400 transition mobile-link">Pricing</a></li>
+        <li><a href="#contact" class="block py-2 hover:text-green-400 transition mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-24 px-6 bg-gradient-to-b from-gray-900 to-black" id="hero">
+    <h2 class="text-4xl md:text-6xl font-extrabold mb-6" data-aos="fade-down">Track Your Fitness with AI</h2>
+    <p class="text-lg max-w-xl mx-auto mb-8" data-aos="fade-up">PulseTrack is your smart companion that keeps you fit, motivated, and on track — powered by AI.</p>
+    <a href="#" class="bg-green-400 text-black px-6 py-3 font-semibold rounded-full hover:bg-green-300 transition transform hover:scale-105" data-aos="zoom-in">Get Started</a>
+    <div class="mt-12" data-aos="fade-up">
+      <img src="https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg" alt="Hero Image" class="mx-auto rounded-xl w-full max-w-md">
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-20 px-6 bg-gray-800" id="features">
+    <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Features You'll Love</h2>
+    <div class="grid md:grid-cols-3 gap-12">
+      <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" alt="AI Coach" class="w-20 h-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2">AI Coaching</h3>
+        <p class="text-gray-300">Get personalized fitness advice powered by real-time AI.</p>
+      </div>
+      <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="Analytics" class="w-20 h-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2">Progress Tracking</h3>
+        <p class="text-gray-300">Visualize your goals, milestones, and improvements easily.</p>
+      </div>
+      <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+        <img src="https://cdn-icons-png.flaticon.com/512/992/992651.png" alt="Community" class="w-20 h-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2">Community Support</h3>
+        <p class="text-gray-300">Connect with a vibrant fitness community for motivation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="py-20 px-6 bg-black" id="pricing">
+    <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Choose Your Plan</h2>
+    <div class="grid md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+      <div class="border border-gray-700 p-8 rounded-xl" data-aos="zoom-in">
+        <h3 class="text-2xl font-bold mb-4">Free Plan</h3>
+        <p class="text-gray-400 mb-6">Basic tracking and access to community.</p>
+        <p class="text-4xl font-bold mb-6">$0</p>
+        <button class="bg-green-400 text-black px-6 py-2 rounded-full font-semibold hover:bg-green-300 transition">Start Free</button>
+      </div>
+      <div class="border border-green-400 p-8 rounded-xl" data-aos="zoom-in" data-aos-delay="200">
+        <h3 class="text-2xl font-bold mb-4">Pro Plan</h3>
+        <p class="text-gray-400 mb-6">AI coaching, advanced insights, and priority support.</p>
+        <p class="text-4xl font-bold mb-6">$9.99/mo</p>
+        <button class="bg-green-400 text-black px-6 py-2 rounded-full font-semibold hover:bg-green-300 transition">Upgrade</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact/Footer -->
+  <footer class="py-10 px-6 bg-gray-800 text-center" id="contact">
+    <p class="text-gray-400">Have questions? Contact us at <a href="mailto:support@pulsetrack.ai" class="text-green-400">support@pulsetrack.ai</a></p>
+    <p class="text-sm mt-4 text-gray-500">&copy; 2025 PulseTrack. All rights reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true });
+
+    // Mobile menu toggle functionality
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    // Toggle mobile menu
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking on links
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!mobileMenu.contains(e.target) && !mobileMenuButton.contains(e.target)) {
+        mobileMenu.classList.add('hidden');
+      }
+    });
+  </script>
+</body>
+
+</html>
